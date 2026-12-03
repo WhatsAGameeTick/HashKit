@@ -67,18 +67,6 @@ Hashing is not encryption. A hash is a one-way digest, not a way to recover the 
 
 ## Project structure
 
-```text
-HashKit/
-├── HashKit.java
-├── HashKit.jar
-├── MANIFEST.MF
-├── README.md
-├── LICENSE
-├── .gitignore
-├── .gitattributes
-├── CONTRIBUTING.md
-└── CHANGELOG.md
-```
 
 ## License
 
